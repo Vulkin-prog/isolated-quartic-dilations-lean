@@ -1,0 +1,65 @@
+{
+  "h": 1,
+  "cutoff": 43046720,
+  "frequencies": 21523360,
+  "normalization": "increment/(8*pi^4*delta) - 5/27*log_3(1/delta)",
+  "note": "The analytic tail bound does not include floating-point error.",
+  "rows": [
+    {
+      "denominator": 27,
+      "after_leading": -0.1236974148,
+      "predicted": -0.1643518519,
+      "difference": 0.0406544371,
+      "upper_tail_bound": 6.4842e-06
+    },
+    {
+      "denominator": 54,
+      "after_leading": 0.0179838539,
+      "predicted": -0.0034129173,
+      "difference": 0.0213967712,
+      "upper_tail_bound": 1.29685e-05
+    },
+    {
+      "denominator": 243,
+      "after_leading": -0.1590046684,
+      "predicted": -0.1643518519,
+      "difference": 0.0053471835,
+      "upper_tail_bound": 5.83581e-05
+    },
+    {
+      "denominator": 486,
+      "after_leading": -0.0007130493,
+      "predicted": -0.0034129173,
+      "difference": 0.0026998681,
+      "upper_tail_bound": 0.0001167162
+    },
+    {
+      "denominator": 2187,
+      "after_leading": -0.163745416,
+      "predicted": -0.1643518519,
+      "difference": 0.0006064359,
+      "upper_tail_bound": 0.000525223
+    },
+    {
+      "denominator": 4374,
+      "after_leading": -0.0031626969,
+      "predicted": -0.0034129173,
+      "difference": 0.0002502205,
+      "upper_tail_bound": 0.0010504461
+    },
+    {
+      "denominator": 19683,
+      "after_leading": -0.1643530998,
+      "predicted": -0.1643518519,
+      "difference": -1.2479e-06,
+      "upper_tail_bound": 0.0047270074
+    },
+    {
+      "denominator": 39366,
+      "after_leading": -0.0038535284,
+      "predicted": -0.0034129173,
+      "difference": -0.0004406111,
+      "upper_tail_bound": 0.0094540149
+    }
+  ]
+}

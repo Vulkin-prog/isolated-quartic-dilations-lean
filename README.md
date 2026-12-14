@@ -1,9 +1,28 @@
 # An isolated quartic correlation under signed prime dilations
 
-Lean 4 project for Brice Pouly’s [paper on Zenodo](https://doi.org/10.5281/zenodo.24578889). The target is a single Palomar record covering this paper.
+Lean 4 companion to Brice Pouly’s [article](https://doi.org/10.5281/zenodo.24578889). **Partial formalization.** The [statement map and research log](docs/findings.md) distinguish proved results from analytic and probabilistic steps still open. One candidate Palomar comparison is prepared for this article. No registry submission or revised manuscript is claimed.
 
-**Status — source mapping.** The [concordance](docs/concordance.md) locates 15 statement environments by PDF page and TeX file. The edition, archive and PDF digests are fixed in the [source manifest](docs/source.json). Run `python3 scripts/check_sources.py` to verify the release. There is no claim of Lean coverage or registry acceptance at this stage.
+* [Denser support](docs/packing.md) with pairwise disjoint free labels, exact signed interpolation, density $5/96$ before further sieving and reflected class densities even for infinite prime sets.
+* [Three-adic averages](docs/clock.md) in closed form. The note derives a proposed leading constant and a periodic second term for the spectral cusp.
+* [Finite-group box comparison](IsolatedQuartic/Boxes.lean) for different laws in each direction and [reciprocal error propagation](IsolatedQuartic/Strata.lean) to every later stratum.
+* [Involutive coupling](docs/windows.md) excluding simultaneous primes anywhere in two growing windows.
 
-The toolchain is [Lean 4.37.0-rc2](lean-toolchain), with Mathlib at the corresponding release candidate. The [research log](docs/findings.md) tracks changes to hypotheses, mathematical improvements, corrections and obstacles as proofs are developed.
+## Reproduce the checks
 
-Software is licensed under [Apache-2.0](LICENSE). The paper and its headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAI Codex (GPT-6) prepared the index and project files at the author’s request.
+Use [Lean 4.37.0-rc2](lean-toolchain) and the committed dependency manifest.
+
+```sh
+lake exe cache get
+lake build
+python3 scripts/axioms.py --check
+lake comparator --paranoid --json
+python3 scripts/check_sources.py
+python3 scripts/audit.py
+python3 scripts/cusp.py
+```
+
+The last command needs NumPy. The source verifier accepts a local directory containing the [pinned Zenodo files](docs/source.json). The [concordance](docs/concordance.md) locates every numbered source statement.
+
+[Challenge](Challenge.lean) is independent of the proof library and deliberately leaves exactly 68 statements open. [Solution](Solution.lean) supplies the corresponding checked theorems. All six local kernel reports passed the [comparison](docs/comparator-report.json). The [inventory](docs/axioms.json) checks 333 declarations against the permitted axioms. See the [validation hashes](docs/validation.json), [rendering check](docs/rendering.json) and [metadata](formalization.yaml).
+
+Software is licensed under [Apache-2.0](LICENSE). The source paper and headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE) and [code provenance](docs/reuse.json). OpenAI Codex (GPT-6) developed and checked this project at the author's request.

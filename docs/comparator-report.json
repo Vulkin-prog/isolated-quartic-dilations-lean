@@ -1,0 +1,128 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl _private.IsolatedQuartic.Templates.0.IsolatedQuartic.rows_disjoint._proof_1_1: lean4lean took 1452\n[anonymous]:thmDecl _private.IsolatedQuartic.Product.0.IsolatedQuartic.hits_base._proof_1_3: lean4lean took 1590\nchecked 18816 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 18819 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 18819 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.3s (index 0.0s), check 3.2s\ncon-leche: stats: check pool: 3.207s wall, 5 workers, 18820 records, busy 15.915s (99.2%); tail 0.029s after the last start, 5 busy then, 0.062s worker-time in it (42.4%)\ncon-leche: stats: peak RSS 0.36 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["IsolatedQuartic.Results.rows_valid",
+    "IsolatedQuartic.Results.rows_disjoint",
+    "IsolatedQuartic.Results.unique_label",
+    "IsolatedQuartic.Results.free_prime",
+    "IsolatedQuartic.Results.signed_lift",
+    "IsolatedQuartic.Results.no_selected",
+    "IsolatedQuartic.Results.disjoint_free",
+    "IsolatedQuartic.Results.sign_correction",
+    "IsolatedQuartic.Results.program",
+    "IsolatedQuartic.Results.four_count",
+    "IsolatedQuartic.Results.hits_base",
+    "IsolatedQuartic.Results.count_product",
+    "IsolatedQuartic.Results.loss_prime",
+    "IsolatedQuartic.Results.sieve_error",
+    "IsolatedQuartic.Results.base_density",
+    "IsolatedQuartic.Results.natural_density",
+    "IsolatedQuartic.Results.density_floor",
+    "IsolatedQuartic.Results.positive_density",
+    "IsolatedQuartic.Results.gain_finite",
+    "IsolatedQuartic.Results.previous_limit",
+    "IsolatedQuartic.Results.improvement",
+    "IsolatedQuartic.Results.base_mirror",
+    "IsolatedQuartic.Results.masked_eq",
+    "IsolatedQuartic.Results.masked_density",
+    "IsolatedQuartic.Results.reflected_density",
+    "IsolatedQuartic.Results.outside",
+    "IsolatedQuartic.Results.isolates",
+    "IsolatedQuartic.Results.repeated",
+    "IsolatedQuartic.Results.agree_twice",
+    "IsolatedQuartic.Results.valid_block",
+    "IsolatedQuartic.Results.proper",
+    "IsolatedQuartic.Results.block_moment",
+    "IsolatedQuartic.Results.flip",
+    "IsolatedQuartic.Results.influence_identity",
+    "IsolatedQuartic.Results.influence",
+    "IsolatedQuartic.Results.frequencies",
+    "IsolatedQuartic.Results.single_error",
+    "IsolatedQuartic.Results.single_mean",
+    "IsolatedQuartic.Results.pair_recursion",
+    "IsolatedQuartic.Results.plain_pair",
+    "IsolatedQuartic.Results.bonus_pair",
+    "IsolatedQuartic.Results.restored",
+    "IsolatedQuartic.Results.cap_min",
+    "IsolatedQuartic.Results.one_site",
+    "IsolatedQuartic.Results.equal_orders",
+    "IsolatedQuartic.Results.unequal_orders",
+    "IsolatedQuartic.Results.main_term",
+    "IsolatedQuartic.Results.consecutive",
+    "IsolatedQuartic.Results.layers",
+    "IsolatedQuartic.Results.leading_digit",
+    "IsolatedQuartic.Results.mass",
+    "IsolatedQuartic.Results.mass_totient",
+    "IsolatedQuartic.Results.thin_period",
+    "IsolatedQuartic.Results.candidates_le",
+    "IsolatedQuartic.Results.reserve",
+    "IsolatedQuartic.Results.edge_injective",
+    "IsolatedQuartic.Results.involutive",
+    "IsolatedQuartic.Results.separate",
+    "IsolatedQuartic.Results.finite_coupling",
+    "IsolatedQuartic.Results.variance",
+    "IsolatedQuartic.Results.commute_steps",
+    "IsolatedQuartic.Results.mixed_boxes",
+    "IsolatedQuartic.Results.local_boxes",
+    "IsolatedQuartic.Results.next_stratum",
+    "IsolatedQuartic.Results.every_later",
+    "IsolatedQuartic.Results.cofinal",
+    "IsolatedQuartic.Results.window_coupling",
+    "IsolatedQuartic.Results.prime_coupling"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [4992/5056] Built IsolatedQuartic.BasisData (1.3s)\n✔ [4994/5056] Built IsolatedQuartic.BoxData (1.1s)\n✔ [4996/5056] Built IsolatedQuartic.Templates (1.9s)\n✔ [4998/5056] Built IsolatedQuartic.Jensen (1.2s)\n✔ [5000/5056] Built IsolatedQuartic.Strip (1.1s)\n✔ [5002/5056] Built IsolatedQuartic.Boxes (1.0s)\n✔ [5004/5056] Built IsolatedQuartic.Strata (1.3s)\n✔ [5006/5056] Built IsolatedQuartic.Program (1.5s)\n✔ [5008/5056] Built IsolatedQuartic.PrimeTest (1.1s)\n✔ [5010/5056] Built IsolatedQuartic.Periodic (1.0s)\n✔ [5012/5056] Built IsolatedQuartic.Product (2.2s)\n✔ [5014/5056] Built IsolatedQuartic.Positive (1.3s)\n✔ [5016/5056] Built IsolatedQuartic.Loss (1.4s)\n✔ [5018/5056] Built IsolatedQuartic.Density (1.1s)\n✔ [5020/5056] Built IsolatedQuartic.Gain (1.2s)\n✔ [5022/5056] Built IsolatedQuartic.Reflection (952ms)\n✔ [5024/5056] Built IsolatedQuartic.Masked (1.3s)\n✔ [5026/5056] Built IsolatedQuartic.Geometry (931ms)\n✔ [5028/5056] Built IsolatedQuartic.Thin (1.4s)\n✔ [5030/5056] Built IsolatedQuartic.Digits (1.4s)\n✔ [5032/5056] Built IsolatedQuartic.Block (1.7s)\n✔ [5034/5056] Built IsolatedQuartic.Targets (1.1s)\n✔ [5036/5056] Built IsolatedQuartic.Influence (1.0s)\n✔ [5038/5056] Built IsolatedQuartic.PairMean (1.4s)\n✔ [5040/5056] Built IsolatedQuartic.Pairing (1.3s)\n✔ [5042/5056] Built IsolatedQuartic.Quartet (1.4s)\n✔ [5044/5056] Built IsolatedQuartic.Swaps (1.0s)\n✔ [5046/5056] Built IsolatedQuartic.Minimum (1.9s)\n✔ [5048/5056] Built IsolatedQuartic.Coupling (1.4s)\n✔ [5050/5056] Built IsolatedQuartic.Spectrum (1.3s)\n✔ [5052/5056] Built IsolatedQuartic (688ms)\n✔ [5054/5056] Built Solution (1.4s)\nBuild completed successfully (5056 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4991/4993] Built Challenge (2.3s)\nwarning: Challenge.lean:339:8: declaration uses `sorry`\nwarning: Challenge.lean:342:8: declaration uses `sorry`\nwarning: Challenge.lean:346:8: declaration uses `sorry`\nwarning: Challenge.lean:351:8: declaration uses `sorry`\nwarning: Challenge.lean:356:8: declaration uses `sorry`\nwarning: Challenge.lean:361:8: declaration uses `sorry`\nwarning: Challenge.lean:365:8: declaration uses `sorry`\nwarning: Challenge.lean:370:8: declaration uses `sorry`\nwarning: Challenge.lean:374:8: declaration uses `sorry`\nwarning: Challenge.lean:384:8: declaration uses `sorry`\nwarning: Challenge.lean:388:8: declaration uses `sorry`\nwarning: Challenge.lean:391:8: declaration uses `sorry`\nwarning: Challenge.lean:395:8: declaration uses `sorry`\nwarning: Challenge.lean:399:8: declaration uses `sorry`\nwarning: Challenge.lean:404:8: declaration uses `sorry`\nwarning: Challenge.lean:408:8: declaration uses `sorry`\nwarning: Challenge.lean:412:8: declaration uses `sorry`\nwarning: Challenge.lean:416:8: declaration uses `sorry`\nwarning: Challenge.lean:419:8: declaration uses `sorry`\nwarning: Challenge.lean:423:8: declaration uses `sorry`\nwarning: Challenge.lean:427:8: declaration uses `sorry`\nwarning: Challenge.lean:430:8: declaration uses `sorry`\nwarning: Challenge.lean:433:8: declaration uses `sorry`\nwarning: Challenge.lean:437:8: declaration uses `sorry`\nwarning: Challenge.lean:442:8: declaration uses `sorry`\nwarning: Challenge.lean:446:8: declaration uses `sorry`\nwarning: Challenge.lean:451:8: declaration uses `sorry`\nwarning: Challenge.lean:458:8: declaration uses `sorry`\nwarning: Challenge.lean:466:8: declaration uses `sorry`\nwarning: Challenge.lean:470:8: declaration uses `sorry`\nwarning: Challenge.lean:474:8: declaration uses `sorry`\nwarning: Challenge.lean:479:8: declaration uses `sorry`\nwarning: Challenge.lean:484:8: declaration uses `sorry`\nwarning: Challenge.lean:488:8: declaration uses `sorry`\nwarning: Challenge.lean:493:8: declaration uses `sorry`\nwarning: Challenge.lean:498:8: declaration uses `sorry`\nwarning: Challenge.lean:503:8: declaration uses `sorry`\nwarning: Challenge.lean:507:8: declaration uses `sorry`\nwarning: Challenge.lean:510:8: declaration uses `sorry`\nwarning: Challenge.lean:515:8: declaration uses `sorry`\nwarning: Challenge.lean:519:8: declaration uses `sorry`\nwarning: Challenge.lean:522:8: declaration uses `sorry`\nwarning: Challenge.lean:526:8: declaration uses `sorry`\nwarning: Challenge.lean:530:8: declaration uses `sorry`\nwarning: Challenge.lean:535:8: declaration uses `sorry`\nwarning: Challenge.lean:542:8: declaration uses `sorry`\nwarning: Challenge.lean:548:8: declaration uses `sorry`\nwarning: Challenge.lean:554:8: declaration uses `sorry`\nwarning: Challenge.lean:559:8: declaration uses `sorry`\nwarning: Challenge.lean:564:8: declaration uses `sorry`\nwarning: Challenge.lean:568:8: declaration uses `sorry`\nwarning: Challenge.lean:572:8: declaration uses `sorry`\nwarning: Challenge.lean:577:8: declaration uses `sorry`\nwarning: Challenge.lean:581:8: declaration uses `sorry`\nwarning: Challenge.lean:584:8: declaration uses `sorry`\nwarning: Challenge.lean:589:8: declaration uses `sorry`\nwarning: Challenge.lean:595:8: declaration uses `sorry`\nwarning: Challenge.lean:599:8: declaration uses `sorry`\nwarning: Challenge.lean:604:8: declaration uses `sorry`\nwarning: Challenge.lean:609:8: declaration uses `sorry`\nwarning: Challenge.lean:614:8: declaration uses `sorry`\nwarning: Challenge.lean:619:8: declaration uses `sorry`\nwarning: Challenge.lean:623:8: declaration uses `sorry`\nwarning: Challenge.lean:627:8: declaration uses `sorry`\nwarning: Challenge.lean:632:8: declaration uses `sorry`\nwarning: Challenge.lean:638:8: declaration uses `sorry`\nwarning: Challenge.lean:645:8: declaration uses `sorry`\nwarning: Challenge.lean:652:8: declaration uses `sorry`\nBuild completed successfully (4993 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

@@ -1,0 +1,2863 @@
+{
+  "IsolatedQuartic.D": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.D_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.D_mod": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Q": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.Results.agree_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.base_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.base_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.block_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.bonus_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.candidates_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.cap_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.cofinal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.commute_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.consecutive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.count_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.density_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.disjoint_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.edge_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.equal_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.every_later": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.finite_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.four_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.free_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.frequencies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.gain_finite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.hits_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.improvement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.influence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.influence_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.involutive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.isolates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.leading_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.local_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.loss_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.main_term": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.masked_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.masked_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.mass_totient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.mixed_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.natural_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.next_stratum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.no_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.one_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.outside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.pair_recursion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.plain_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.positive_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.previous_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.prime_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.proper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.reflected_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.repeated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.reserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.restored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.rows_disjoint": {
+    "axioms": [],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.rows_valid": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.sieve_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.sign_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.signed_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.single_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.single_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.thin_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.unequal_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.unique_label": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.valid_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Results.window_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.Row": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "IsolatedQuartic.accepted": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.accepted_base": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.adic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.adic_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.adic_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.admissible": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.agree_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Geometry.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.among": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.anchor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.argument_dvd": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.at_scale": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.base": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.base_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.base_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.base_pos": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.block_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Block.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.bonus_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.box_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.bump": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.bump_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.bump_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.by_quotient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Loss.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.candidate_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Targets.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.candidates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.candidates_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Targets.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.candidates_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Targets.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.cap_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.carry": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.classDensity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.classTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.class_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.class_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.class_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.clock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.clockMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.clock_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.closeValue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.close_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Pairing.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.close_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.cofinal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.colSign": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.col_parity": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Program.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.column_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.combine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.commute_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.consecutive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.coprime_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.countA": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.count_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.count_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.couples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.decDisjoint": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "instance"
+  },
+  "IsolatedQuartic.decRow": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "instance"
+  },
+  "IsolatedQuartic.decreasing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.defectFee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.den": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.den_cases": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.density_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.density_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.depth": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.depth_zero": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.digit_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.dilates": {
+    "axioms": [],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.directed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.disjointRow": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.disjoint_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Program.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.disjoint_pair_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.divisible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.drop_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.edge": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.edge_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Pairing.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.edge_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Pairing.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.edge_safe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Pairing.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.edge_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.equal_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.eventual_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Coupling.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.every_later": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.exchange": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.exchange_cases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.extra_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Loss.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.face_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.faces": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.fee_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.finite_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.finite_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Coupling.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.first_direction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.flat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.flat_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.flat_smooth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.flat_translate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Block.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.flip_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.four_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PrimeTest.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.four_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PrimeTest.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.frame": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.free_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.free_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.frequencies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.gain_finite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Gain.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.gain_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Gain.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.headU": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.hits_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_code": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_repeat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.hits_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.improvement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Gain.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.inRow": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.incU": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.influence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Influence.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.influence_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Influence.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.involutive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.isolates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Geometry.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.large": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.later_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.leading_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.leftover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.liftX": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.liouville": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.load": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.local_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.location": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.loss_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Loss.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.main_term": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.mark_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.mask_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.masked": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.masked_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.masked_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.masked_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.masked_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Thin.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.mass_totient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Thin.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.matched": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.mixed_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.natural_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.next_stratum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.no_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.omegaN": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strata.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.one_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Pairing.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.one_column": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PrimeTest.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.one_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.one_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.origin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.outside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Geometry.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.pair_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.pair_recursion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.pair_start": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.pair_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.per_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.period": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.period_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.periodic": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.periodic_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.periodic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Periodic.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.phi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.plain_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.positive_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.possible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.possible_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Targets.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.previous_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Gain.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.primeSet": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.prime_ceiling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.prime_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Coupling.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.primesTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.productTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.product_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.product_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.product_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.program": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Program.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.proper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Block.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.psi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.publishedTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.quartet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.quartet_digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.reads_label": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Program.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.reflect_residue": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.reflected_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.remaining": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.remaining_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Loss.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.repeated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Geometry.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.replace_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.reserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Targets.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.reserved": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.restore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.restored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.rotate_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.row_mod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.row_number": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.row_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.rows": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.rows_disjoint": {
+    "axioms": [],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.rows_valid": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.same_digit": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PairMean.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.scalar_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.scaled_depth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.shared": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Influence.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.shifted": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.sieve_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.sift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.sift_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Density.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.sift_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.sift_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.sign_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Program.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.signed_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Strip.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.single_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Influence.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.single_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.single_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.single_partner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Swaps.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.single_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/PrimeTest.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.site": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.site_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.sliced_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Masked.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.smooth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.smooth_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.speed": {
+    "axioms": [],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.split_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BoxData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.steps_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.swap_multiple": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Reflection.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.switch_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Boxes.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.tail_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.tail_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Positive.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.thin_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Thin.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.three_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.through_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Product.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.transfer_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.twinValue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.twin_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.two_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Quartet.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.unequal_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.unique_label": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Templates.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.unit_adic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.unit_bump": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Digits.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.val": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.validRow": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "IsolatedQuartic/BasisData.lean",
+    "kind": "def"
+  },
+  "IsolatedQuartic.valid_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Block.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Jensen.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.window_coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Coupling.lean",
+    "kind": "theorem"
+  },
+  "IsolatedQuartic.zero_adic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "IsolatedQuartic/Minimum.lean",
+    "kind": "theorem"
+  }
+}

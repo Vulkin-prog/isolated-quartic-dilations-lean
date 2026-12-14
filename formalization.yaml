@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: An isolated quartic correlation under signed prime dilations
+  description: A denser family of disjoint labels, infinite sieve limits, exact clock evaluations and
+    an involutive strengthening of the coupling of prime windows.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.DS
+sources:
+- title: An isolated quartic correlation under signed prime dilations
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578889
+  type: paper
+  relationship: formalizes
+  location: Sections 1–2, Theorem 4.1 and Lemma 4.2 (arithmetic parts), Lemma 5.2, Corollary 6.2 and
+    Proposition 8.1.
+  note: Partial formalization with new results. The uniform realization in Theorem 1.1 and the dynamical
+    constructions are outside the comparison.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Track the larger support, the normalization of the ternary clock, and all additional
+      hypotheses in each comparison.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The finite label and sieve calculations include the infinite reciprocal-summable case. The clock
+    uses a direct digit recurrence. Exact finite image equality and an involution implement the uniform-law
+    coupling.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The support in Theorem 1.1 is replaced by sixteen reflected progressions with density 5/96 before
+    further sieving. The real-valued means enter at the level of a single probability block. The all-rows
+    interpolation theorem is for prescribed signs.
+  - Neither the global probability construction nor its uniform discrepancy estimates are asserted. The
+    influence sum and the repeated-root calculations are separate deterministic results.
+  - The clock is evaluated by limits of full ternary residue averages for the ordered valuation configurations
+    in the Fourier formula. Derivation of that formula from the division model and regularity of its
+    spectrum remain external.
+  - The box comparison allows unrelated laws, with recursive conjugate pairs encoding the raw normalized
+    cube averages. The reciprocal error criterion needs only an unbounded sequence of finite-mass strata.
+  - The coupling is strengthened to a single involution separating every pair of offsets in a growing
+    window. Uniformity is encoded by finite bijections.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
+  relationship: adapts
+  note: 2 modules adapted. See docs/reuse.json for the precise file-level provenance.
