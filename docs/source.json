@@ -1,0 +1,25 @@
+{
+  "id": 24578889,
+  "title": "An isolated quartic correlation under signed prime dilations",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578889",
+  "conceptdoi": "10.5281/zenodo.24578888",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Isolated_Quartic_Correlation_sources.zip",
+      "url": "https://zenodo.org/api/records/24578889/files/Isolated_Quartic_Correlation_sources.zip/content",
+      "size": 51503,
+      "checksum": "md5:e272bb212022f9246e9ef5a6c92fe1db",
+      "sha256": "3b90b82d6d434ceb267ee160865bc15e6a2e6c92f98ee969a2514fc06a4a058f"
+    },
+    {
+      "filename": "Isolated_Quartic_Correlation.pdf",
+      "url": "https://zenodo.org/api/records/24578889/files/Isolated_Quartic_Correlation.pdf/content",
+      "size": 548511,
+      "checksum": "md5:3b437e7ef3f1b38eee6e0f37a0bfc131",
+      "sha256": "a8a7f416adb55c2e36ce23c910d28448282ade8780b4ce09849795e7a30cec3d"
+    }
+  ]
+}

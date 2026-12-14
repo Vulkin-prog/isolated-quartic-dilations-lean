@@ -1,0 +1,251 @@
+[
+  {
+    "env": "theorem",
+    "source": "main.tex",
+    "start": 48,
+    "end": 61,
+    "labels": [
+      "isol",
+      "delta",
+      "mainbound"
+    ],
+    "caption": "An isolated quartic mean",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 1,
+    "number": "Theorem 1.1",
+    "sha256": "e75bdd23a124b56f9dade29b08dffd0467ba0143e38301128ccc6371b8622c12"
+  },
+  {
+    "env": "proposition",
+    "source": "blocks.tex",
+    "start": 34,
+    "end": 40,
+    "labels": [
+      "affine"
+    ],
+    "caption": "Affine copies of the four sites",
+    "refs": [
+      "isol"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 3,
+    "number": "Proposition 2.1",
+    "sha256": "59e807f73fe273a78596db98b8bfffaeb59ff55eb594346a73471a1c80cf313a"
+  },
+  {
+    "env": "proposition",
+    "source": "blocks.tex",
+    "start": 83,
+    "end": 90,
+    "labels": [
+      "coarse"
+    ],
+    "caption": "",
+    "refs": [
+      "isol"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 5,
+    "number": "Proposition 3.1",
+    "sha256": "a3eb17acb4ba7510dc99931de016411f2b148c30b8285b2dbfe33bb345398d0a"
+  },
+  {
+    "env": "proposition",
+    "source": "blocks.tex",
+    "start": 101,
+    "end": 109,
+    "labels": [
+      "spectators"
+    ],
+    "caption": "",
+    "refs": [
+      "isol"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 6,
+    "number": "Proposition 3.2",
+    "sha256": "1ecee8cd572c3616f03f5992f421f8729997e9f5d2bff19bacec23ed8c3493c4"
+  },
+  {
+    "env": "theorem",
+    "source": "division.tex",
+    "start": 34,
+    "end": 40,
+    "labels": [
+      "adic",
+      "threshold"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 7,
+    "number": "Theorem 4.1",
+    "sha256": "099f26207f6cb02dcbd8b57f1c8d076a3ace2a67b30f52b353e1977032a5f89f"
+  },
+  {
+    "env": "lemma",
+    "source": "division.tex",
+    "start": 66,
+    "end": 73,
+    "labels": [
+      "spectrum",
+      "rho"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 8,
+    "number": "Lemma 4.2",
+    "sha256": "6225679db085fdc51d08c6af661d125b47225ec352a1b7b94f788bbba1f8e65b"
+  },
+  {
+    "env": "corollary",
+    "source": "division.tex",
+    "start": 97,
+    "end": 103,
+    "labels": [
+      "cusp"
+    ],
+    "caption": "Behaviour at zero frequency",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 9,
+    "number": "Corollary 4.3",
+    "sha256": "cefeee9ecd5d91e9667b016c95bbf83fb8071f37feee8f06756496baf6805f99"
+  },
+  {
+    "env": "theorem",
+    "source": "realisation.tex",
+    "start": 8,
+    "end": 20,
+    "labels": [
+      "real",
+      "local"
+    ],
+    "caption": "",
+    "refs": [
+      "dyn"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 10,
+    "number": "Theorem 5.1",
+    "sha256": "e8cbba43519c26ff1be485c20655e655ab7c2005511f5420e59a37b8948a7ad5"
+  },
+  {
+    "env": "lemma",
+    "source": "realisation.tex",
+    "start": 81,
+    "end": 95,
+    "labels": [
+      "box-local",
+      "box-bound"
+    ],
+    "caption": "Local boxes control a global norm",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 12,
+    "number": "Lemma 5.2",
+    "sha256": "584159613045a928b8b801a76ed796b8f66b9c3faec09b8d8c14c114197276f8"
+  },
+  {
+    "env": "lemma",
+    "source": "realisation.tex",
+    "start": 151,
+    "end": 159,
+    "labels": [
+      "density-stability"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 14,
+    "number": "Lemma 5.3",
+    "sha256": "50e39a7a010d3e1f350c63a27bd279fd64bb61c8b43d9c22411c7f9044896437"
+  },
+  {
+    "env": "proposition",
+    "source": "local-orders.tex",
+    "start": 8,
+    "end": 19,
+    "labels": [
+      "orders",
+      "all-lengths"
+    ],
+    "caption": "The first order requiring a cutoff",
+    "refs": [
+      "dyn",
+      "realisation"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 16,
+    "number": "Proposition 5.4",
+    "sha256": "e1da53a1c7d88f08fb70e914828babff530b1329dd9364f098b07296ba0fcbf7"
+  },
+  {
+    "env": "proposition",
+    "source": "bands.tex",
+    "start": 7,
+    "end": 14,
+    "labels": [
+      "moving",
+      "defect"
+    ],
+    "caption": "",
+    "refs": [
+      "real"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 17,
+    "number": "Proposition 6.1",
+    "sha256": "e3b30751b85b256bf349b37d5839349d2981e7f5be6520a64dde28168ac78cda"
+  },
+  {
+    "env": "corollary",
+    "source": "bands.tex",
+    "start": 60,
+    "end": 66,
+    "labels": [
+      "strata"
+    ],
+    "caption": "",
+    "refs": [
+      "moving"
+    ],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 19,
+    "number": "Corollary 6.2",
+    "sha256": "57bbb1c85feb68d3744f987d78d545e1f6a33722e23966e2c54569d103a736ec"
+  },
+  {
+    "env": "proposition",
+    "source": "comparisons.tex",
+    "start": 6,
+    "end": 17,
+    "labels": [
+      "matching",
+      "rect"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 20,
+    "number": "Proposition 7.1",
+    "sha256": "f6b385a10c3c70daa1822aa2a159b0ee41a3f6ed53f3f22eb811956cb565c435"
+  },
+  {
+    "env": "proposition",
+    "source": "comparisons.tex",
+    "start": 63,
+    "end": 70,
+    "labels": [
+      "coupling"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Isolated_Quartic_Correlation.pdf",
+    "page": 22,
+    "number": "Proposition 8.1",
+    "sha256": "60461eb7cd5a714f39119f85412b32579df10ba392a12faf68ebcc640db3b3c5"
+  }
+]
